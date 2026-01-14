@@ -1,0 +1,14 @@
+# Node / build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Secrets (DO NOT COMMIT)
+frontend/public/secrets.js
+.env
+frontend/.env
+backend/.env
+
+# Large media / archives
+*.mp4
+*.zip
